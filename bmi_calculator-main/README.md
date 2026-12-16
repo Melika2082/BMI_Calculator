@@ -1,16 +1,48 @@
-# bmi_calc
+# BMI Calculator | تو چنده ؟ BMI
 
-A new Flutter project.
+A Persian RTL body mass index calculator built with Flutter. Enter weight and height, tap «! محاسبه کن», and get a BMI rounded to two decimals with a plain-language Persian category.
 
-## Getting Started
+> This is the nested Flutter project folder (`bmi_calculator-main/`). For the full overview, see the [repository README](../README.md).
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Two centered input fields: «وزن» (weight) and «قد» (height)
+- Button «! محاسبه کن» calculates weight divided by height squared
+- Result to two decimals, with a Persian category:
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+| BMI | Message shown | Meaning |
+|---|---|---|
+| Above 25 | شما اضافه وزن دارید | Overweight |
+| 18.5 to 25 | وزن شما نرمال است | Normal weight |
+| Below 18.5 | وزن شما کم‌تر از حد نرمال است | Below the normal range |
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Orange and near-black accents on a grey and white background with curved shapes
+- Persian RTL interface using the Dana font from `fonts/dm.ttf`
+
+## Notes
+
+- There are no unit labels. Use kilograms and metres for a meaningful result.
+- Empty or non-numeric input is not validated yet.
+- `pubspec.yaml` declares an `images/` asset folder that is not in the repository, and its Dart SDK constraint is `<3.0.0`. You may need a compatible Flutter version or an adjusted constraint to run it.
+- `lib/screens/test_screen.dart` is an unused demo screen.
+
+## Run
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Structure
+
+```text
+lib/
+├── main.dart
+├── constants/constants.dart
+├── screens/
+│   ├── home_screen.dart
+│   └── test_screen.dart
+└── widgets/
+    ├── background_shape_left.dart
+    └── background_shape_right.dart
+```
